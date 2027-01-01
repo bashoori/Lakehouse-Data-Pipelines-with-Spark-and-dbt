@@ -1,0 +1,20 @@
+# Secrets
+.env
+profiles.yml
+
+# Python
+.venv/
+__pycache__/
+
+# dbt
+target/
+dbt_packages/
+logs/
+.user.yml
+
+# Local data (small lookup tables go in lakehouse_dbt/seeds)
+data/*
+!data/.gitkeep
+
+# macOS
+.DS_Store
