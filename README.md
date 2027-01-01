@@ -4,6 +4,12 @@ A local data engineering learning project. dbt transforms data inside PostgreSQL
 
 **Current state:** the database and the dbt connection work, and the model folders are ready. There are no models yet. PySpark and Airflow are planned and not set up.
 
+## Architecture
+
+![Planned pipeline: Airflow loads CSV and JSON files into PostgreSQL, then runs and tests dbt models](docs/architecture.png)
+
+*Target architecture. PostgreSQL and the dbt project are set up today. Airflow and the `dags/` folder are planned. The dbt profile is stored in the home folder at `~/.dbt/profiles.yml`, not inside this project.*
+
 ## Stack
 
 - PostgreSQL 16 (Docker Compose)
